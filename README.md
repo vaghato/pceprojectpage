@@ -43,6 +43,10 @@ When publication is authorized, GitHub Pages can serve `main` at `/ (root)` from
 this repository. All local asset URLs are relative, so the page works under its
 repository path as well as a custom domain.
 
+The poster QR code targets the planned GitHub Pages address:
+<https://vaghato.github.io/pceprojectpage/>. It will work once Pages is enabled at
+that address; it does not point to the private review preview.
+
 The Code button remains disabled. The talk and slides links open the
 [official NeurIPS presentation page](https://neurips.cc/virtual/2026/loc/sydney/poster/154909).
 No slide deck is copied here.
