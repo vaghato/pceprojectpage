@@ -580,7 +580,7 @@
     ],
     "groups": {
       "scannet_only": "ScanNet-only training",
-      "five_datasets": "Five-dataset training",
+      "five_datasets": "Multi-dataset training",
       "other_multi_dataset": "Other multi-dataset training"
     },
     "protocol": "Foreground excludes wall, floor, and ceiling. † official checkpoints; ♭ reproductions from Mosaic3D paper. RegionPLC+SceneVerse uses seven sources, not the five-dataset PCE protocol.",
