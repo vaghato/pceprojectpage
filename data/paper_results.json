@@ -1,0 +1,1508 @@
+{
+  "source": {
+    "checkout": "research/pce_overleaf_arxiv_audit_20261112/project",
+    "commit": "cf93e00",
+    "paper": "Point Clustering Encoders",
+    "policy": "Only active rendered paper rows. No experiment additions or disabled LaTeX tables."
+  },
+  "supervised": {
+    "table_label": "tab:outdoor_semantic_segmentation",
+    "table_number": 1,
+    "source": "experiments.tex:34-57",
+    "datasets": [
+      "nuScenes Val",
+      "Waymo Val",
+      "SemanticKITTI Val"
+    ],
+    "metrics": [
+      "mIoU",
+      "mAcc",
+      "allAcc"
+    ],
+    "groups": {
+      "single_dataset": "Single-dataset supervised training",
+      "multi_dataset_ppt": "Multi-dataset supervised training with PPT"
+    },
+    "protocol": "Validation with test-time augmentation; do not compare directly to no-TTA ablations/pruning.",
+    "rows": [
+      {
+        "method": "MinkUNet",
+        "group": "single_dataset",
+        "parameters_M": null,
+        "parameters_display": "—",
+        "metrics": {
+          "mIoU": [
+            73.3,
+            65.9,
+            63.8
+          ],
+          "mAcc": [
+            null,
+            76.6,
+            null
+          ],
+          "allAcc": [
+            null,
+            null,
+            null
+          ]
+        }
+      },
+      {
+        "method": "SphereFormer",
+        "group": "single_dataset",
+        "parameters_M": null,
+        "parameters_display": "—",
+        "metrics": {
+          "mIoU": [
+            78.4,
+            69.9,
+            67.8
+          ],
+          "mAcc": [
+            null,
+            null,
+            null
+          ],
+          "allAcc": [
+            null,
+            null,
+            null
+          ]
+        }
+      },
+      {
+        "method": "PTv2",
+        "group": "single_dataset",
+        "parameters_M": null,
+        "parameters_display": "—",
+        "metrics": {
+          "mIoU": [
+            80.2,
+            70.6,
+            70.3
+          ],
+          "mAcc": [
+            null,
+            80.2,
+            null
+          ],
+          "allAcc": [
+            null,
+            null,
+            null
+          ]
+        }
+      },
+      {
+        "method": "PTv3",
+        "group": "single_dataset",
+        "parameters_M": 46.2,
+        "parameters_display": "46.2M",
+        "metrics": {
+          "mIoU": [
+            80.4,
+            71.3,
+            69.1
+          ],
+          "mAcc": [
+            87.2,
+            80.5,
+            76.1
+          ],
+          "allAcc": [
+            94.7,
+            94.7,
+            92.6
+          ]
+        }
+      },
+      {
+        "method": "PCE-AD",
+        "group": "single_dataset",
+        "parameters_M": 29.0,
+        "parameters_display": "29.0M",
+        "metrics": {
+          "mIoU": [
+            81.9,
+            72.9,
+            69.8
+          ],
+          "mAcc": [
+            88.3,
+            80.4,
+            76.2
+          ],
+          "allAcc": [
+            94.8,
+            94.9,
+            92.8
+          ]
+        }
+      },
+      {
+        "method": "PCE-PU",
+        "group": "single_dataset",
+        "parameters_M": 16.0,
+        "parameters_display": "16.0M",
+        "metrics": {
+          "mIoU": [
+            81.8,
+            73.1,
+            70.0
+          ],
+          "mAcc": [
+            88.4,
+            80.9,
+            76.4
+          ],
+          "allAcc": [
+            95.0,
+            95.1,
+            92.7
+          ]
+        }
+      },
+      {
+        "method": "PCE-FU",
+        "group": "single_dataset",
+        "parameters_M": 16.0,
+        "parameters_display": "16.0M",
+        "metrics": {
+          "mIoU": [
+            81.9,
+            72.9,
+            70.1
+          ],
+          "mAcc": [
+            88.4,
+            81.0,
+            76.2
+          ],
+          "allAcc": [
+            95.2,
+            95.0,
+            92.8
+          ]
+        }
+      },
+      {
+        "method": "PTv3 + PPT",
+        "group": "multi_dataset_ppt",
+        "parameters_M": 46.2,
+        "parameters_display": "46.2M",
+        "metrics": {
+          "mIoU": [
+            81.2,
+            72.1,
+            72.3
+          ],
+          "mAcc": [
+            87.5,
+            81.3,
+            77.5
+          ],
+          "allAcc": [
+            94.8,
+            94.8,
+            93.4
+          ]
+        }
+      },
+      {
+        "method": "PCE-AD + PPT",
+        "group": "multi_dataset_ppt",
+        "parameters_M": 29.0,
+        "parameters_display": "29.0M",
+        "metrics": {
+          "mIoU": [
+            82.3,
+            72.9,
+            72.3
+          ],
+          "mAcc": [
+            88.4,
+            81.8,
+            77.6
+          ],
+          "allAcc": [
+            96.1,
+            95.0,
+            93.5
+          ]
+        }
+      },
+      {
+        "method": "PCE-PU + PPT",
+        "group": "multi_dataset_ppt",
+        "parameters_M": 16.0,
+        "parameters_display": "16.0M",
+        "metrics": {
+          "mIoU": [
+            82.5,
+            73.1,
+            72.3
+          ],
+          "mAcc": [
+            88.6,
+            81.7,
+            77.5
+          ],
+          "allAcc": [
+            96.0,
+            95.2,
+            93.4
+          ]
+        }
+      },
+      {
+        "method": "PCE-FU + PPT",
+        "group": "multi_dataset_ppt",
+        "parameters_M": 16.0,
+        "parameters_display": "16.0M",
+        "metrics": {
+          "mIoU": [
+            82.4,
+            73.0,
+            72.4
+          ],
+          "mAcc": [
+            88.6,
+            81.9,
+            77.4
+          ],
+          "allAcc": [
+            96.2,
+            95.2,
+            93.4
+          ]
+        }
+      }
+    ]
+  },
+  "ssl": {
+    "table_label": "tab:outdoor_semantic_segmentation-ssl",
+    "table_number": 2,
+    "source": "experiments.tex:65-102",
+    "datasets": [
+      "nuScenes Val",
+      "Waymo Val",
+      "SemanticKITTI Val"
+    ],
+    "metrics": [
+      "mIoU",
+      "mAcc",
+      "allAcc"
+    ],
+    "groups": {
+      "supervised_reference": "Supervised references (without SSL)",
+      "affine_probing": "Affine-head probing: encoder and RAP frozen",
+      "decoder_probing": "Decoder probing: pretrained backbone frozen",
+      "full_finetuning": "Full fine-tuning: encoder and all prediction modules trained",
+      "rap_adaptation": "RAP adaptation: encoder blocks frozen; no parametric decoder"
+    },
+    "parameter_definition": "Adaptation rows count trained modules; a frozen backbone remains present. Supervised references show full model counts.",
+    "rows": [
+      {
+        "method": "Sonata",
+        "group": "supervised_reference",
+        "parameters_M": 124.8,
+        "parameters_display": "124.8M",
+        "metrics": {
+          "mIoU": [
+            80.4,
+            71.3,
+            69.1
+          ],
+          "mAcc": [
+            87.2,
+            80.5,
+            76.1
+          ],
+          "allAcc": [
+            94.7,
+            94.7,
+            92.6
+          ]
+        }
+      },
+      {
+        "method": "PCE",
+        "group": "supervised_reference",
+        "parameters_M": 39.5,
+        "parameters_display": "39.5M",
+        "metrics": {
+          "mIoU": [
+            81.9,
+            72.9,
+            70.7
+          ],
+          "mAcc": [
+            88.9,
+            81.6,
+            77.5
+          ],
+          "allAcc": [
+            95.2,
+            95.2,
+            93.2
+          ]
+        }
+      },
+      {
+        "method": "Sonata (affine head)",
+        "group": "affine_probing",
+        "parameters_M": 0.02,
+        "parameters_display": "0.02M",
+        "metrics": {
+          "mIoU": [
+            66.1,
+            60.5,
+            62.0
+          ],
+          "mAcc": [
+            77.2,
+            72.5,
+            72.5
+          ],
+          "allAcc": [
+            92.4,
+            92.5,
+            91.0
+          ]
+        }
+      },
+      {
+        "method": "PCE (affine head)",
+        "group": "affine_probing",
+        "parameters_M": 0.02,
+        "parameters_display": "0.02M",
+        "metrics": {
+          "mIoU": [
+            66.6,
+            63.0,
+            62.0
+          ],
+          "mAcc": [
+            80.0,
+            73.0,
+            72.6
+          ],
+          "allAcc": [
+            91.1,
+            92.9,
+            91.0
+          ]
+        }
+      },
+      {
+        "method": "Sonata (decoder + skips)",
+        "group": "decoder_probing",
+        "parameters_M": 16.3,
+        "parameters_display": "16.3M",
+        "metrics": {
+          "mIoU": [
+            77.3,
+            70.8,
+            68.4
+          ],
+          "mAcc": [
+            85.9,
+            78.8,
+            76.5
+          ],
+          "allAcc": [
+            94.2,
+            94.3,
+            92.3
+          ]
+        }
+      },
+      {
+        "method": "PCE (decoder + skips)",
+        "group": "decoder_probing",
+        "parameters_M": 6.9,
+        "parameters_display": "6.9M",
+        "metrics": {
+          "mIoU": [
+            79.1,
+            72.0,
+            69.1
+          ],
+          "mAcc": [
+            85.8,
+            80.1,
+            76.6
+          ],
+          "allAcc": [
+            94.3,
+            94.3,
+            92.4
+          ]
+        }
+      },
+      {
+        "method": "Sonata (encoder + decoder + skips)",
+        "group": "full_finetuning",
+        "parameters_M": 124.8,
+        "parameters_display": "124.8M",
+        "metrics": {
+          "mIoU": [
+            81.7,
+            72.9,
+            72.6
+          ],
+          "mAcc": [
+            87.9,
+            81.9,
+            77.9
+          ],
+          "allAcc": [
+            95.0,
+            94.9,
+            93.4
+          ]
+        }
+      },
+      {
+        "method": "PCE (encoder + affine head)",
+        "group": "full_finetuning",
+        "parameters_M": 39.5,
+        "parameters_display": "39.5M",
+        "metrics": {
+          "mIoU": [
+            82.0,
+            73.1,
+            72.4
+          ],
+          "mAcc": [
+            88.9,
+            81.9,
+            78.1
+          ],
+          "allAcc": [
+            95.3,
+            95.4,
+            93.4
+          ]
+        }
+      },
+      {
+        "method": "PCE (encoder + decoder + no skips)",
+        "group": "full_finetuning",
+        "parameters_M": 46.3,
+        "parameters_display": "46.3M",
+        "metrics": {
+          "mIoU": [
+            81.6,
+            72.8,
+            72.2
+          ],
+          "mAcc": [
+            87.6,
+            81.5,
+            77.0
+          ],
+          "allAcc": [
+            94.7,
+            94.7,
+            92.8
+          ]
+        }
+      },
+      {
+        "method": "PCE (encoder + decoder + skips)",
+        "group": "full_finetuning",
+        "parameters_M": 46.5,
+        "parameters_display": "46.5M",
+        "metrics": {
+          "mIoU": [
+            81.7,
+            72.9,
+            72.8
+          ],
+          "mAcc": [
+            87.9,
+            81.9,
+            78.0
+          ],
+          "allAcc": [
+            95.0,
+            94.9,
+            93.4
+          ]
+        }
+      },
+      {
+        "method": "PCE (RAP + affine head)",
+        "group": "rap_adaptation",
+        "parameters_M": 4.7,
+        "parameters_display": "4.7M",
+        "metrics": {
+          "mIoU": [
+            81.5,
+            72.6,
+            72.4
+          ],
+          "mAcc": [
+            87.6,
+            81.6,
+            77.2
+          ],
+          "allAcc": [
+            94.9,
+            94.6,
+            92.8
+          ]
+        }
+      }
+    ]
+  },
+  "open_vocabulary": {
+    "table_label": "tab:scannet200_semantic",
+    "table_number": 3,
+    "source": "experiments.tex:163-298",
+    "datasets": [
+      "ScanNet20",
+      "ScanNet++",
+      "Matterport3D-160",
+      "ScanNet200"
+    ],
+    "class_counts": [
+      20,
+      100,
+      160,
+      200
+    ],
+    "metrics": [
+      "f-mIoU",
+      "f-mAcc"
+    ],
+    "groups": {
+      "scannet_only": "ScanNet-only training",
+      "five_datasets": "Five-dataset training",
+      "other_multi_dataset": "Other multi-dataset training"
+    },
+    "protocol": "Foreground excludes wall, floor, and ceiling. † official checkpoints; ♭ reproductions from Mosaic3D paper. RegionPLC+SceneVerse uses seven sources, not the five-dataset PCE protocol.",
+    "rows": [
+      {
+        "method": "OpenScene-3D†",
+        "group": "scannet_only",
+        "parameters_M": null,
+        "parameters_display": "—",
+        "training_datasets": [
+          "ScanNet"
+        ],
+        "metrics": {
+          "f-mIoU": [
+            57.5,
+            8.8,
+            5.7,
+            6.4
+          ],
+          "f-mAcc": [
+            72.4,
+            14.7,
+            10.7,
+            12.2
+          ]
+        }
+      },
+      {
+        "method": "PLA",
+        "group": "scannet_only",
+        "parameters_M": null,
+        "parameters_display": "—",
+        "training_datasets": [
+          "ScanNet"
+        ],
+        "metrics": {
+          "f-mIoU": [
+            19.1,
+            null,
+            null,
+            1.8
+          ],
+          "f-mAcc": [
+            41.5,
+            null,
+            null,
+            3.1
+          ]
+        }
+      },
+      {
+        "method": "RegionPLC",
+        "group": "scannet_only",
+        "parameters_M": null,
+        "parameters_display": "—",
+        "training_datasets": [
+          "ScanNet"
+        ],
+        "metrics": {
+          "f-mIoU": [
+            59.6,
+            null,
+            null,
+            9.1
+          ],
+          "f-mAcc": [
+            77.5,
+            null,
+            null,
+            17.3
+          ]
+        }
+      },
+      {
+        "method": "RegionPLC♭",
+        "group": "scannet_only",
+        "parameters_M": null,
+        "parameters_display": "—",
+        "training_datasets": [
+          "ScanNet"
+        ],
+        "metrics": {
+          "f-mIoU": [
+            55.6,
+            11.3,
+            6.2,
+            9.2
+          ],
+          "f-mAcc": [
+            76.3,
+            20.1,
+            13.3,
+            16.4
+          ]
+        }
+      },
+      {
+        "method": "OV3D",
+        "group": "scannet_only",
+        "parameters_M": null,
+        "parameters_display": "—",
+        "training_datasets": [
+          "ScanNet"
+        ],
+        "metrics": {
+          "f-mIoU": [
+            64.0,
+            null,
+            null,
+            8.7
+          ],
+          "f-mAcc": [
+            76.3,
+            null,
+            null,
+            null
+          ]
+        }
+      },
+      {
+        "method": "Mosaic3D",
+        "group": "scannet_only",
+        "parameters_M": 43.7,
+        "parameters_display": "43.7M",
+        "training_datasets": [
+          "ScanNet"
+        ],
+        "metrics": {
+          "f-mIoU": [
+            65.0,
+            16.2,
+            8.6,
+            13.0
+          ],
+          "f-mAcc": [
+            82.5,
+            27.1,
+            17.8,
+            24.5
+          ]
+        }
+      },
+      {
+        "method": "PCE-AD",
+        "group": "scannet_only",
+        "parameters_M": 44.8,
+        "parameters_display": "44.8M",
+        "training_datasets": [
+          "ScanNet"
+        ],
+        "metrics": {
+          "f-mIoU": [
+            66.4,
+            18.0,
+            8.6,
+            13.1
+          ],
+          "f-mAcc": [
+            82.7,
+            32.0,
+            17.7,
+            24.4
+          ]
+        }
+      },
+      {
+        "method": "PCE-PU",
+        "group": "scannet_only",
+        "parameters_M": 31.1,
+        "parameters_display": "31.1M",
+        "training_datasets": [
+          "ScanNet"
+        ],
+        "metrics": {
+          "f-mIoU": [
+            66.6,
+            18.2,
+            8.7,
+            13.1
+          ],
+          "f-mAcc": [
+            82.9,
+            31.1,
+            17.7,
+            24.4
+          ]
+        }
+      },
+      {
+        "method": "PCE-FU",
+        "group": "scannet_only",
+        "parameters_M": 31.1,
+        "parameters_display": "31.1M",
+        "training_datasets": [
+          "ScanNet"
+        ],
+        "metrics": {
+          "f-mIoU": [
+            66.6,
+            18.1,
+            8.8,
+            13.3
+          ],
+          "f-mAcc": [
+            82.9,
+            31.1,
+            17.9,
+            24.6
+          ]
+        }
+      },
+      {
+        "method": "RegionPLC + SceneVerse",
+        "group": "other_multi_dataset",
+        "parameters_M": null,
+        "parameters_display": "—",
+        "training_datasets": [
+          "MultiScan",
+          "3RScan",
+          "ScanNet",
+          "ARKitScenes",
+          "HM3D",
+          "Structured3D",
+          "ProcTHOR"
+        ],
+        "metrics": {
+          "f-mIoU": [
+            61.0,
+            null,
+            null,
+            null
+          ],
+          "f-mAcc": [
+            79.7,
+            null,
+            null,
+            null
+          ]
+        }
+      },
+      {
+        "method": "Mosaic3D†",
+        "group": "five_datasets",
+        "parameters_M": 43.7,
+        "parameters_display": "43.7M",
+        "training_datasets": [
+          "ScanNet",
+          "ARKitScenes",
+          "ScanNet++",
+          "Matterport3D",
+          "Structured3D"
+        ],
+        "metrics": {
+          "f-mIoU": [
+            68.1,
+            18.0,
+            13.1,
+            15.7
+          ],
+          "f-mAcc": [
+            84.4,
+            29.0,
+            27.7,
+            28.3
+          ]
+        }
+      },
+      {
+        "method": "PCE-AD",
+        "group": "five_datasets",
+        "parameters_M": 44.8,
+        "parameters_display": "44.8M",
+        "training_datasets": [
+          "ScanNet",
+          "ARKitScenes",
+          "ScanNet++",
+          "Matterport3D",
+          "Structured3D"
+        ],
+        "metrics": {
+          "f-mIoU": [
+            68.6,
+            20.0,
+            13.3,
+            15.7
+          ],
+          "f-mAcc": [
+            85.0,
+            32.1,
+            26.0,
+            28.0
+          ]
+        }
+      },
+      {
+        "method": "PCE-PU",
+        "group": "five_datasets",
+        "parameters_M": 31.1,
+        "parameters_display": "31.1M",
+        "training_datasets": [
+          "ScanNet",
+          "ARKitScenes",
+          "ScanNet++",
+          "Matterport3D",
+          "Structured3D"
+        ],
+        "metrics": {
+          "f-mIoU": [
+            70.0,
+            20.3,
+            15.1,
+            16.0
+          ],
+          "f-mAcc": [
+            86.0,
+            32.6,
+            29.2,
+            28.2
+          ]
+        }
+      },
+      {
+        "method": "PCE-FU",
+        "group": "five_datasets",
+        "parameters_M": 31.1,
+        "parameters_display": "31.1M",
+        "training_datasets": [
+          "ScanNet",
+          "ARKitScenes",
+          "ScanNet++",
+          "Matterport3D",
+          "Structured3D"
+        ],
+        "metrics": {
+          "f-mIoU": [
+            70.1,
+            20.2,
+            15.1,
+            16.2
+          ],
+          "f-mAcc": [
+            86.1,
+            32.5,
+            29.2,
+            28.4
+          ]
+        }
+      }
+    ]
+  },
+  "rap_ablations": {
+    "table_label": "tab:centroid_topology_ablation",
+    "source": "supplementary.tex:124-150",
+    "protocol": "nuScenes validation, without test-time augmentation",
+    "topology": [
+      {
+        "variant": "Spatial RAP",
+        "mIoU": 79.4,
+        "mAcc": 85.6,
+        "allAcc": 94.5,
+        "latency_increase_pct": null
+      },
+      {
+        "variant": "+ Dynamic supertokens",
+        "mIoU": 80.3,
+        "mAcc": 86.6,
+        "allAcc": 94.6,
+        "latency_increase_pct": 5
+      },
+      {
+        "variant": "++ Serialized RAP",
+        "mIoU": 81.1,
+        "mAcc": 87.1,
+        "allAcc": 94.6,
+        "latency_increase_pct": 5
+      },
+      {
+        "variant": "+++ Reserialize parent",
+        "mIoU": 79.2,
+        "mAcc": 85.2,
+        "allAcc": 94.4,
+        "latency_increase_pct": 6
+      },
+      {
+        "variant": "++++ Reserialize assignments: grid",
+        "mIoU": 79.2,
+        "mAcc": 85.5,
+        "allAcc": 94.4,
+        "latency_increase_pct": 11
+      },
+      {
+        "variant": "++++ Reserialize assignments: 1-NN",
+        "mIoU": 80.0,
+        "mAcc": 85.5,
+        "allAcc": 94.5,
+        "latency_increase_pct": 11
+      }
+    ],
+    "iterations_masses": [
+      {
+        "iterations": 2,
+        "masses": "uniform",
+        "mIoU": 79.8,
+        "mAcc": 86.4,
+        "allAcc": 94.5
+      },
+      {
+        "iterations": 3,
+        "masses": "uniform",
+        "mIoU": 80.0,
+        "mAcc": 86.4,
+        "allAcc": 94.6
+      },
+      {
+        "iterations": 3,
+        "masses": "propagate",
+        "mIoU": 80.3,
+        "mAcc": 86.6,
+        "allAcc": 94.6
+      }
+    ],
+    "note": "Topology variants rebuild RAP cross-neighborhoods. They do not isolate a single refresh of the next encoder intra-level graph. Latencies are reported +% as in the paper; do not reinterpret them as absolute runtime."
+  },
+  "multihead": {
+    "table_label": "tab:multihead_ablation",
+    "source": "supplementary.tex:681-699",
+    "datasets": [
+      "nuScenes Val",
+      "Waymo Val",
+      "SemanticKITTI Val"
+    ],
+    "protocol": "Supervised PCE-FU; fixed total feature width; single-dataset training; no PPT; no TTA. Other experiments use H=1.",
+    "rows": [
+      {
+        "heads": 1,
+        "metrics": {
+          "mIoU": [
+            78.7,
+            70.0,
+            68.0
+          ],
+          "mAcc": [
+            87.4,
+            80.0,
+            74.3
+          ],
+          "allAcc": [
+            94.2,
+            94.0,
+            91.8
+          ]
+        }
+      },
+      {
+        "heads": 2,
+        "metrics": {
+          "mIoU": [
+            79.0,
+            70.2,
+            68.4
+          ],
+          "mAcc": [
+            87.2,
+            80.0,
+            74.5
+          ],
+          "allAcc": [
+            94.8,
+            94.1,
+            91.8
+          ]
+        }
+      },
+      {
+        "heads": 3,
+        "metrics": {
+          "mIoU": [
+            79.3,
+            70.4,
+            68.5
+          ],
+          "mAcc": [
+            87.2,
+            80.0,
+            74.5
+          ],
+          "allAcc": [
+            94.8,
+            94.2,
+            91.9
+          ]
+        }
+      },
+      {
+        "heads": 4,
+        "metrics": {
+          "mIoU": [
+            79.3,
+            70.2,
+            68.5
+          ],
+          "mAcc": [
+            87.2,
+            80.0,
+            74.5
+          ],
+          "allAcc": [
+            94.7,
+            94.1,
+            91.9
+          ]
+        }
+      }
+    ]
+  },
+  "large_scene": {
+    "table_label": "tab:large_scene_mp3d160",
+    "source": "supplementary.tex:510-543",
+    "protocol": "Matterport3D-160 test,18 buildings; same pretrained model trained on~200K-point crops",
+    "rows": [
+      {
+        "scene": "2t7WUuJeko7",
+        "points_M": 1.09,
+        "regions": 6,
+        "mIoU_crop": 15.9,
+        "mIoU_full": 16.4,
+        "mAcc_crop": 45.9,
+        "mAcc_full": 49.1
+      },
+      {
+        "scene": "5ZKStnWn8Zo",
+        "points_M": 4.34,
+        "regions": 28,
+        "mIoU_crop": 16.8,
+        "mIoU_full": 17.0,
+        "mAcc_crop": 46.5,
+        "mAcc_full": 42.9
+      },
+      {
+        "scene": "ARNzJeq3xxb",
+        "points_M": 2.8,
+        "regions": 19,
+        "mIoU_crop": 20.1,
+        "mIoU_full": 20.2,
+        "mAcc_crop": 53.3,
+        "mAcc_full": 51.9
+      },
+      {
+        "scene": "RPmz2sHmrrY",
+        "points_M": 1.38,
+        "regions": 8,
+        "mIoU_crop": 11.1,
+        "mIoU_full": 12.3,
+        "mAcc_crop": 39.0,
+        "mAcc_full": 39.8
+      },
+      {
+        "scene": "UwV83HsGsw3",
+        "points_M": 3.85,
+        "regions": 30,
+        "mIoU_crop": 11.9,
+        "mIoU_full": 13.0,
+        "mAcc_crop": 47.9,
+        "mAcc_full": 48.9
+      },
+      {
+        "scene": "Vt2qJdWjCF2",
+        "points_M": 3.26,
+        "regions": 25,
+        "mIoU_crop": 9.1,
+        "mIoU_full": 8.7,
+        "mAcc_crop": 26.2,
+        "mAcc_full": 26.9
+      },
+      {
+        "scene": "WYY7iVyf5p8",
+        "points_M": 2.85,
+        "regions": 25,
+        "mIoU_crop": 16.3,
+        "mIoU_full": 21.7,
+        "mAcc_crop": 50.0,
+        "mAcc_full": 57.2
+      },
+      {
+        "scene": "YFuZgdQ5vWj",
+        "points_M": 2.76,
+        "regions": 24,
+        "mIoU_crop": 18.6,
+        "mIoU_full": 20.5,
+        "mAcc_crop": 51.2,
+        "mAcc_full": 50.8
+      },
+      {
+        "scene": "YVUC4YcDtcY",
+        "points_M": 1.59,
+        "regions": 10,
+        "mIoU_crop": 8.3,
+        "mIoU_full": 10.0,
+        "mAcc_crop": 35.0,
+        "mAcc_full": 37.9
+      },
+      {
+        "scene": "fzynW3qQPVF",
+        "points_M": 4.64,
+        "regions": 31,
+        "mIoU_crop": 13.4,
+        "mIoU_full": 14.0,
+        "mAcc_crop": 49.0,
+        "mAcc_full": 48.1
+      },
+      {
+        "scene": "gYvKGZ5eRqb",
+        "points_M": 0.22,
+        "regions": 1,
+        "mIoU_crop": 3.4,
+        "mIoU_full": 3.4,
+        "mAcc_crop": 19.4,
+        "mAcc_full": 19.4
+      },
+      {
+        "scene": "gxdoqLR6rwA",
+        "points_M": 0.61,
+        "regions": 4,
+        "mIoU_crop": 3.3,
+        "mIoU_full": 3.7,
+        "mAcc_crop": 21.6,
+        "mAcc_full": 20.2
+      },
+      {
+        "scene": "jtcxE69GiFV",
+        "points_M": 5.61,
+        "regions": 38,
+        "mIoU_crop": 15.0,
+        "mIoU_full": 14.1,
+        "mAcc_crop": 43.3,
+        "mAcc_full": 42.9
+      },
+      {
+        "scene": "pa4otMbVnkk",
+        "points_M": 6.23,
+        "regions": 37,
+        "mIoU_crop": 14.6,
+        "mIoU_full": 15.0,
+        "mAcc_crop": 41.5,
+        "mAcc_full": 40.4
+      },
+      {
+        "scene": "q9vSo1VnCiC",
+        "points_M": 3.53,
+        "regions": 22,
+        "mIoU_crop": 14.6,
+        "mIoU_full": 15.6,
+        "mAcc_crop": 45.6,
+        "mAcc_full": 47.5
+      },
+      {
+        "scene": "rqfALeAoiTq",
+        "points_M": 3.0,
+        "regions": 27,
+        "mIoU_crop": 9.7,
+        "mIoU_full": 10.5,
+        "mAcc_crop": 36.2,
+        "mAcc_full": 41.0
+      },
+      {
+        "scene": "wc2JMjhGNzB",
+        "points_M": 6.64,
+        "regions": 42,
+        "mIoU_crop": 16.5,
+        "mIoU_full": 19.1,
+        "mAcc_crop": 42.4,
+        "mAcc_full": 45.8
+      },
+      {
+        "scene": "yqstnuAEVhm",
+        "points_M": 4.1,
+        "regions": 29,
+        "mIoU_crop": 17.4,
+        "mIoU_full": 16.9,
+        "mAcc_crop": 40.7,
+        "mAcc_full": 38.4
+      }
+    ],
+    "aggregate": {
+      "mIoU_crop": 15.1,
+      "mIoU_full": 15.5,
+      "mAcc_crop": 29.2,
+      "mAcc_full": 29.5
+    },
+    "note": "Source table labels per-scene columns mIoU/mAcc; prose describes foreground metrics. Paper headline up to6.5M points although maximum table entry6.64M. Current qualitative housevideo5.59M points/21classes uses a distinct protocol."
+  },
+  "large_scene_per_class": {
+    "table_label": "tab:per_class_mp3d160",
+    "source": "supplementary.tex:547-577",
+    "protocol": "Largest15gainsand5drops from global confusion matrix pooled over18buildings. Per-class IoU/Acc, not per-class mIoU.",
+    "rows": [
+      {
+        "class": "ball",
+        "IoU_crop": 0.1,
+        "IoU_full": 29.9,
+        "delta_IoU": 29.8,
+        "Acc_crop": 0.2,
+        "Acc_full": 49.9
+      },
+      {
+        "class": "pool table",
+        "IoU_crop": 73.2,
+        "IoU_full": 100.0,
+        "delta_IoU": 26.8,
+        "Acc_crop": 90.0,
+        "Acc_full": 100.0
+      },
+      {
+        "class": "printer",
+        "IoU_crop": 23.1,
+        "IoU_full": 45.7,
+        "delta_IoU": 22.6,
+        "Acc_crop": 42.4,
+        "Acc_full": 66.8
+      },
+      {
+        "class": "column",
+        "IoU_crop": 48.2,
+        "IoU_full": 59.1,
+        "delta_IoU": 10.9,
+        "Acc_crop": 75.7,
+        "Acc_full": 76.7
+      },
+      {
+        "class": "shelves",
+        "IoU_crop": 21.5,
+        "IoU_full": 31.4,
+        "delta_IoU": 9.9,
+        "Acc_crop": 31.7,
+        "Acc_full": 49.2
+      },
+      {
+        "class": "faucet",
+        "IoU_crop": 28.2,
+        "IoU_full": 37.5,
+        "delta_IoU": 9.3,
+        "Acc_crop": 42.8,
+        "Acc_full": 52.1
+      },
+      {
+        "class": "microwave",
+        "IoU_crop": 8.4,
+        "IoU_full": 17.4,
+        "delta_IoU": 9.0,
+        "Acc_crop": 33.5,
+        "Acc_full": 57.8
+      },
+      {
+        "class": "ottoman",
+        "IoU_crop": 0.0,
+        "IoU_full": 8.6,
+        "delta_IoU": 8.6,
+        "Acc_crop": 0.0,
+        "Acc_full": 10.4
+      },
+      {
+        "class": "blanket",
+        "IoU_crop": 0.6,
+        "IoU_full": 7.4,
+        "delta_IoU": 6.8,
+        "Acc_crop": 1.6,
+        "Acc_full": 14.1
+      },
+      {
+        "class": "desk",
+        "IoU_crop": 24.9,
+        "IoU_full": 30.2,
+        "delta_IoU": 5.3,
+        "Acc_crop": 39.8,
+        "Acc_full": 47.0
+      },
+      {
+        "class": "exercise equipment",
+        "IoU_crop": 4.9,
+        "IoU_full": 9.8,
+        "delta_IoU": 4.9,
+        "Acc_crop": 9.0,
+        "Acc_full": 17.7
+      },
+      {
+        "class": "television",
+        "IoU_crop": 40.0,
+        "IoU_full": 44.9,
+        "delta_IoU": 4.9,
+        "Acc_crop": 65.5,
+        "Acc_full": 64.9
+      },
+      {
+        "class": "water cooler",
+        "IoU_crop": 0.6,
+        "IoU_full": 4.7,
+        "delta_IoU": 4.1,
+        "Acc_crop": 2.0,
+        "Acc_full": 17.6
+      },
+      {
+        "class": "treadmill",
+        "IoU_crop": 0.0,
+        "IoU_full": 4.1,
+        "delta_IoU": 4.1,
+        "Acc_crop": 0.0,
+        "Acc_full": 4.8
+      },
+      {
+        "class": "washing machine",
+        "IoU_crop": 51.8,
+        "IoU_full": 55.7,
+        "delta_IoU": 3.9,
+        "Acc_crop": 59.4,
+        "Acc_full": 61.0
+      },
+      {
+        "class": "piano",
+        "IoU_crop": 78.7,
+        "IoU_full": 56.6,
+        "delta_IoU": -22.1,
+        "Acc_crop": 98.5,
+        "Acc_full": 70.8
+      },
+      {
+        "class": "rug",
+        "IoU_crop": 27.2,
+        "IoU_full": 12.6,
+        "delta_IoU": -14.6,
+        "Acc_crop": 57.3,
+        "Acc_full": 22.8
+      },
+      {
+        "class": "garbage bin",
+        "IoU_crop": 36.1,
+        "IoU_full": 27.5,
+        "delta_IoU": -8.6,
+        "Acc_crop": 74.8,
+        "Acc_full": 70.4
+      },
+      {
+        "class": "blinds",
+        "IoU_crop": 12.4,
+        "IoU_full": 4.0,
+        "delta_IoU": -8.4,
+        "Acc_crop": 69.8,
+        "Acc_full": 18.3
+      },
+      {
+        "class": "telephone",
+        "IoU_crop": 7.0,
+        "IoU_full": 0.0,
+        "delta_IoU": -7.0,
+        "Acc_crop": 7.6,
+        "Acc_full": 0.0
+      }
+    ]
+  },
+  "pruning": {
+    "source": "experiments.tex:301-376; supplementary.tex:302-313",
+    "protocol": "nuScenes validation; inference-only; no pruning-aware retraining; no TTA, multi-crop fragments or voting",
+    "edge": {
+      "figure_label": "fig:markov_tran_edge_prun",
+      "pdf": "pce_draft/Figures/pruning/pruning_compact.pdf",
+      "definition": "Retain each fine token top-k supertoken assignments, renormalize, recompute masses and reverse operator.",
+      "k_values": [
+        null,
+        40,
+        20,
+        15,
+        10,
+        5,
+        3,
+        2,
+        1
+      ],
+      "explicit_pdf_annotation": {
+        "top_k": 10,
+        "mIoU": 78.71,
+        "peak_memory_MB": 816
+      },
+      "visible_prose_memory_saving_up_to_pct": 40,
+      "excluded_stale_disabled_caption": "75.15vs75.05mIoU and73%edgeskept appear only in disabled iffalselatex; actual currentplotlabels78.71,816MB."
+    },
+    "token": {
+      "figure_label": "fig:prob_supertok_prun",
+      "pdf": "pce_draft/Figures/pruning/token_pruning_curves.pdf",
+      "definition": "Remove small-mass supertokens from the representation and encoder blocks, with possible cascaded reduction of subsequent stages.",
+      "scopes": [
+        "stage1",
+        "stages1-2",
+        "stages1-3",
+        "stages1-4"
+      ],
+      "target_fraction_range": [
+        0.2,
+        0.95
+      ],
+      "aggressive_memory_remaining_approx_pct": 15,
+      "target_fraction_definition": "Fraction of coarse supertokens retained at each selected stage, ranked by token mass. 75% means keeping75%, removing25% locally; further stages may shrink by cascade.",
+      "reported_at_75pct_kept": {
+        "stage1_mIoU_drop": 4.3,
+        "stages1_to4_mIoU_drop": 11.2
+      },
+      "source_wording_caution": "Paperprose says75%stage1pruning, but currentfigure and code use75%target keepfraction. Website shouldsaykeeping75%, notpruning75%."
+    },
+    "combined": {
+      "figure_label": "fig:token_pruning_combined_curves",
+      "pdf": "pce_draft/Figures/pruning/token_pruning_combined_curves.pdf",
+      "definition": "Token-mass pruning plus edge top-k=10; same four scopes; inference only."
+    },
+    "display_recommendation": "Use original curve PDFs as figures rather than invent full numeric series. Exact annotationk10 canbe a stat; articulate memory/accuracy tradeoff, not zero-cost compression."
+  },
+  "recommended_website_scope": [
+    "All rows and all metrics from main Tables1–3 via protocol/metric toggles.",
+    "Open-vocabulary table before qualitative appendix comparisons (geometric vs learned groups and entropy).",
+    "Full18-building appendix table available as details under crop/full demonstration.",
+    "Fully supervised section last; add original edge/token/combined pruning curves below.",
+    "Ablation and multihead tables as optional details near RAP or final supervised section, preserving no-TTA protocol."
+  ],
+  "excluded": [
+    "Experiments.tex param_comparison andparam_breakdown areinsideiffalse, not renderedpaper.",
+    "Do not treat unseen draft dataefficiency placeholdersasresults."
+  ]
+}

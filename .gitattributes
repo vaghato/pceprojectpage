@@ -1,0 +1,6 @@
+# Preserve downloadable documents and media as binary files.
+*.pdf binary
+*.pdf.part* binary
+*.pptx binary
+*.mp4 binary
+*.webp binary
