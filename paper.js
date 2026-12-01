@@ -17,8 +17,6 @@ fetch('assets/appendix/scenes.json').then(r=>r.json()).then(scenes=>{
   const titles={geometric:'Geometric pooling',grouping:'Learned grouping',entropy:'Grouping entropy'};
   Object.entries(titles).forEach(([id,title])=>document.getElementById('ov-'+id+'-caption').textContent=title+' · level '+level);
   document.querySelectorAll('.ov-level').forEach(b=>{b.disabled=!scene.panels['geometric_l'+b.dataset.level];b.setAttribute('aria-pressed',String(Number(b.dataset.level)===level));});
-  [2,3,4].forEach(l=>document.getElementById('ov-hierarchy-'+l).src='assets/appendix/'+scene.panels['grouping_l'+l]);
-  document.getElementById('ov-full-figure').href='assets/appendix/'+scene.full_figure;
   document.getElementById('ov-scene-meta').textContent=scene.dataset+' · '+scene.split+' scene'+(scene.id==='scannetpp'?' · compare levels 2, 3, and 4':' · geometric comparison shown at level 4');
  }
  document.querySelectorAll('.ov-level').forEach(b=>b.addEventListener('click',()=>{level=Number(b.dataset.level);draw();}));select.addEventListener('change',draw);draw();
