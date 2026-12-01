@@ -43,8 +43,9 @@ When publication is authorized, GitHub Pages can serve `main` at `/ (root)` from
 this repository. All local asset URLs are relative, so the page works under its
 repository path as well as a custom domain.
 
-The Code button remains disabled. The existing links to the talk and speaker
-notes still open the separately hosted slide site; no slide deck is copied here.
+The Code button remains disabled. The talk and slides links open the
+[official NeurIPS presentation page](https://neurips.cc/virtual/2026/loc/sydney/poster/154909).
+No slide deck is copied here.
 
 ## License
 
