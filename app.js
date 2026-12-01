@@ -9,7 +9,7 @@ document.querySelectorAll('.stage').forEach(button=>button.addEventListener('cli
  document.querySelector('.step-explanation').textContent=explanations[Number(button.dataset.step)];
 }));
 const dialog=document.getElementById('image-dialog');
-document.addEventListener('click',event=>{const b=event.target.closest('.zoom-image');if(!b)return;const im=b.querySelector('img');document.getElementById('dialog-image').src=b.dataset.zoom||im.src;document.getElementById('dialog-image').alt=im.alt;document.getElementById('dialog-caption').textContent=im.alt;dialog.showModal();});
+document.addEventListener('click',event=>{const b=event.target.closest('.zoom-image');if(!b)return;const im=b.querySelector('img');document.getElementById('dialog-image').src=b.dataset.zoom||im.src;document.getElementById('dialog-image').alt=im.alt;document.getElementById('dialog-image').classList.toggle('semantic-prediction',im.classList.contains('semantic-prediction'));document.getElementById('dialog-caption').textContent=im.alt;dialog.showModal();});
 document.getElementById('close-dialog').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
 fetch('assets/queries.json').then(r=>r.json()).then(scenes=>{
  const select=document.getElementById('scene-select');
